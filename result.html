@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anti-Quiz | Natija</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/cerficate.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body class="anti-bg">
+    <div class="result-wrapper animate-fade-in">
+        <div class="anti-container result-box">
+            <h1 class="anti-title">TEST YAKUNLANDI!</h1>
+            <p class="result-score">Siz <span id="correct-count">0</span> / 30ta savolga to'g'ri javob berdingiz.</p>
+            
+            <div id="certificate-section" class="hidden">
+                <p class="success-msg">Tabriklaymiz! Siz 30 ta savolga toliq javob berganingiz uchun Maxsus Sertifikat bilan taqdirlanasiz!</p>
+                
+                <!-- Antigrafika uslubidagi Sertifikat -->
+                <div class="certificate-card" id="certificate-print">
+                    <div class="cert-border"></div>
+                    <div class="cert-content">
+                        <div class="cert-header">ANTI-TEST ACADEMY // SERTIFIKAT</div>
+                        <div class="cert-body">
+                            <p class="cert-given">Ushbu hujjat topshirildi:</p>
+                            <h2 id="cert-user-name" class="cert-name">FOYDALANUVCHI ISM</h2>
+                            <p class="cert-text">
+                                30 ta savoldan tashkil topgan <strong id="cert-category">Dasturlash</strong> yo'nalishi bo'yicha 
+                                test sinovlaridan muvaffaqiyatli o'tgani va to'liq ishtirok etgani tasdiqlanadi.
+                            </p>
+                        </div>
+                        <div class="cert-footer">
+                            <span>ID: <strong id="cert-id">#9482</strong></span>
+                            <span>Sana: <strong id="cert-date">2026</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <button onclick="window.print()" class="anti-btn btn-block btn-success">Sertifikatni Yuklab Olish (Chop etish)</button>
+            </div>
+
+            <a href="dashboard.html" class="anti-btn btn-block" style="margin-top: 15px; text-align: center; display: block; text-decoration: none;">Bosh sahifaga qaytish</a>
+        </div>
+    </div>
+
+    <script src="js/cerficate.js"></script>
+</body>
+</html>

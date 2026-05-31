@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anti-Quiz | Test jarayoni</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body class="anti-bg">
+    <div class="test-wrapper">
+        <div class="test-header">
+            <span id="current-category" class="badge-tag">Yo'nalish</span>
+            <span id="progress-text" class="badge-tag">Savol: 1/30</span>
+        </div>
+
+        <div class="progress-bar-container">
+            <div id="progress-fill" class="progress-bar-fill"></div>
+        </div>
+
+        <div class="anti-container quiz-box animate-scale-in">
+            <div id="question-text" class="quiz-question">
+                Savol yuklanmoqda...
+            </div>
+            <div id="options-container" class="quiz-options">
+                <!-- Variantlar tugmalari -->
+            </div>
+        </div>
+
+        <div class="test-footer">
+            <button id="next-btn" class="anti-btn btn-primary">Keyingi</button>
+            <button id="quit-btn" class="anti-btn btn-danger">Chiqish</button>
+        </div>
+    </div>
+
+    <script src="js/questions.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+</html>
